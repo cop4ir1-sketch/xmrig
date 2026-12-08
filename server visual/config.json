@@ -1,0 +1,62 @@
+{
+    "autosave": false,
+    "background": false,
+    "colors": true,
+    "title": true,
+
+    "randomx": {
+        "init": -1,
+        "init-avx2": -1,
+        "mode": "auto",
+        "numa": true
+    },
+
+    "cpu": {
+        "enabled": true,
+        "huge-pages": true,
+        "hw-aes": null,
+        "priority": null,
+        "yield": false,
+        "max-threads-hint": 100,
+        "asm": true
+    },
+
+    "opencl": {
+        "enabled": true,
+        "cache": true,
+        "loader": null,
+        "platform": "AMD",
+        "adl": true
+    },
+
+    "cuda": {
+        "enabled": true,
+        "loader": null,
+        "nvml": true
+    },
+
+    "donate-level": 0,
+    "donate-over-proxy": 0,
+
+    "pools": [
+        {
+            "algo": "rx/0",
+            "coin": "monero",
+            "url": "pool.hashvault.pro:443",
+            "user": "41jjhBE2aTEdy2WoVT5hbQUaeBUPJomMoaoFRkiCxhrm3kDWw2hoti2cXDD25Uv8cYXgJGBQ8R7DUXJb5h3ypf3NTQnJWmM",
+            "pass": "Worker1",
+            "keepalive": true,
+            "enabled": true,
+            "tls": true
+        }
+    ],
+
+    "retries": 5,
+    "retry-pause": 5,
+    "print-time": 60,
+    "health-print-time": 60,
+     "log-file": null,
+    "watch": true,
+    "pause-on-battery": false,
+    "pause-on-active": false
+}
